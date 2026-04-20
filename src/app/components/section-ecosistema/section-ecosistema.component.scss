@@ -1,0 +1,44 @@
+.scene-ecosistema {
+  min-height: 100svh;
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+.ecosistema-dim {
+  position: absolute;
+  inset: 0;
+  background: rgba(11, 15, 13, 0.62);
+  z-index: 3;
+  pointer-events: none;
+}
+
+.ecosistema-content {
+  width: 100%;
+  padding-top: clamp(7rem, 14vh, 12rem);
+  padding-bottom: clamp(7rem, 14vh, 12rem);
+}
+
+.ecosistema-header {
+  text-align: center;
+  margin-bottom: clamp(3.5rem, 6vh, 5rem);
+}
+
+.ecosistema-label {
+  display: block;
+  margin-bottom: 1.5rem;
+}
+
+.ecosistema-title {
+  margin-bottom: 1.25rem;
+}
+
+.ecosistema-subtitle {
+  max-width: 520px;
+  margin: 0 auto;
+}
+
+.ecosistema-grid {
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}

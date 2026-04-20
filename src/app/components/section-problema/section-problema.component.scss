@@ -1,0 +1,136 @@
+.scene-problema {
+  min-height: 100svh;
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+.problema-dim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to right, rgba(11, 15, 13, 0.82) 0%, rgba(11, 15, 13, 0.55) 45%, rgba(11, 15, 13, 0.15) 100%);
+  z-index: 3;
+  pointer-events: none;
+}
+
+.problema-content {
+  width: 100%;
+  padding-top: clamp(7rem, 14vh, 12rem);
+  padding-bottom: clamp(7rem, 14vh, 12rem);
+  position: relative;
+}
+
+.problema-copy {
+  max-width: min(560px, 100%);
+}
+
+.problema-label {
+  display: block;
+  margin-bottom: 1.75rem;
+}
+
+.problema-rule {
+  display: block;
+  width: 2rem;
+  height: 2px;
+  background: var(--accent);
+  margin-bottom: 1.75rem;
+}
+
+.problema-title {
+  margin-bottom: 1.75rem;
+}
+
+.problema-body {
+  margin-bottom: 1.5rem;
+}
+
+.problema-lead {
+  margin-bottom: 1.25rem;
+  opacity: 0.75;
+}
+
+.problema-list {
+  margin-bottom: 2.5rem;
+}
+
+.problema-quote {
+  font-size: clamp(1rem, 1.4vw, 1.15rem);
+  font-weight: 600;
+  color: var(--text-primary);
+  line-height: 1.55;
+  border-left: 2px solid var(--accent);
+  padding-left: 1.25rem;
+  margin-bottom: 2rem;
+}
+
+.problema-endnote {
+  opacity: 0.62;
+  line-height: 1.7;
+}
+
+.problema-strong {
+  color: var(--text-primary);
+}
+
+.problema-stat {
+  position: absolute;
+  bottom: clamp(3rem, 6vh, 5rem);
+  right: clamp(1.5rem, 5vw, 6rem);
+  z-index: 10;
+  padding: 1.5rem 1.75rem;
+  background: rgba(11, 15, 13, 0.75);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  max-width: 210px;
+}
+
+.problema-stat-value {
+  font-size: 2.4rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  letter-spacing: -0.04em;
+  line-height: 1;
+  margin-bottom: 0.5rem;
+}
+
+.problema-stat-copy {
+  font-size: 0.72rem;
+  color: var(--text-secondary);
+  line-height: 1.55;
+  margin: 0;
+}
+
+.problem-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--accent);
+  flex-shrink: 0;
+  margin-top: .45rem;
+  opacity: .7;
+}
+
+// Problem list
+.problem-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+
+  li {
+    display: flex;
+    align-items: flex-start;
+    gap: .875rem;
+    padding: .875rem 0;
+    border-bottom: 1px solid var(--border-subtle);
+    font-size: 1.2rem;
+    color: var(--text-secondary);
+    line-height: 1.5;
+
+    &:last-child {
+      border-bottom: none;
+    }
+  }
+}
