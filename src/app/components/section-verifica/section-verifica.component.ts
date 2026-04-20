@@ -80,7 +80,7 @@ export class SectionVerificaComponent implements AfterViewInit {
 
       for (let i = 0; i < TOTAL; i++) {
         const img = new Image();
-        img.src = `../../../assets/frames/verifica/frame_${String(i + 1).padStart(3, '0')}.jpg`;
+        img.src = `assets/frames/verifica/frame_${String(i + 1).padStart(3, '0')}.jpg`;
         frames[i] = img;
       }
 
